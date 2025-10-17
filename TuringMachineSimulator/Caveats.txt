@@ -1,0 +1,5 @@
+Caveats:
+Numbering for states always starts at 0
+Initial state is always the first state listed in the file
+Avoid using the characters _ and # as they are reserved for processing purposes (_ is the noop/empty space for the tape and # is used for input file parsing)
+A successful run will print to the console that it is as such before displaying the list of transitions taken, the transitions taken will always display
